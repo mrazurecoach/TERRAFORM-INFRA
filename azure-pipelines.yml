@@ -15,10 +15,10 @@ variables:
   serviceConnection: '52bb4643-fcdf-4a88-b59f-81f2a1b628d9'
 
 stages:
-  - stage: BUILD STAGE
+  - stage: BUILD
     displayName: this is build stage
     jobs:
-      - job: buil job
+      - job: build
         displayName: this is build job
         steps:
            
